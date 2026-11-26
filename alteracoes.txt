@@ -1,0 +1,6 @@
+---   mudar condição de parada de giro no pivô da função tratarCurvaAcentuada para quando o robô estiver centralizado (erro = [-100, 100])
+
+--- REFAZER TRATARCURVACENTUADA
+
+
+
